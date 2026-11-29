@@ -1,5 +1,141 @@
 # xySat Changelog
 
+## Version v1.1.13
+
+> November 26, 2026
+
+- [`0204669`](https://github.com/pixlcore/xysat/commit/0204669256f794bb7733ac2849d29076e1d9e708): Version 1.1.13
+- [`ddd91df`](https://github.com/pixlcore/xysat/commit/ddd91df925889eea7e3b190c4338e0e12c2f3998): Dep: Bump systeminformation to 5.33.26 for latest fixes.
+- [`0c7a983`](https://github.com/pixlcore/xysat/commit/0c7a983cae76d71d1c330ed9adf04968db0df1c5): Fix: Report Windows satellite upgrade failures
+
+## Version v1.1.12
+
+> November 13, 2026
+
+- [`4410165`](https://github.com/pixlcore/xysat/commit/4410165aee0d7181925e4fe4541ff30971f125d5): Version 1.1.12
+- [`885d7aa`](https://github.com/pixlcore/xysat/commit/885d7aa4c97d81ffdf6ca8842acd5ddef6c8a017): Dep: Bump basic-ftp override to v6.2.6 for vuln fixes.
+- [`28ab804`](https://github.com/pixlcore/xysat/commit/28ab804d1da250a15dc6d1df60e5fbc0c9b2f890): Feature: Add terminal file uploads with destination and ownership controls
+- [`74849b7`](https://github.com/pixlcore/xysat/commit/74849b7b7f488b52692759853cc19db68cc9b288): Dep: Bump pixl-request to v2.6.14 for atomic downloads feature.
+- [`c24cede`](https://github.com/pixlcore/xysat/commit/c24cede48b72e5267d89a9f7fc1da34c8880debc): Meta: Change GitHub Actions x64 runner to use ubuntu-24.04, so it matches the arm64 build.
+- [`50dd0d0`](https://github.com/pixlcore/xysat/commit/50dd0d01f145e68aa7bdf52eca4aac774c36e37b): Dep: Bump Node.js to v24.22.3 for latest November security releases.
+- [`34e7aa6`](https://github.com/pixlcore/xysat/commit/34e7aa64e8f0888343510b1df715515f7e32732d): Fix: Linux disk monitoring on ZFS
+
+## Version v1.1.11
+
+> November 6, 2026
+
+- [`2ca3486`](https://github.com/pixlcore/xysat/commit/2ca34863957c40aa9743c7f8be828ec9d9834fab): Version 1.1.11
+- [`49535c9`](https://github.com/pixlcore/xysat/commit/49535c9c497c5aba3bd2f83c13e4102350022891): Fix: Old upgrade scripts leave stale copies of nested pixl-tools modules.
+
+## Version v1.1.10
+
+> November 6, 2026
+
+- [`40264d8`](https://github.com/pixlcore/xysat/commit/40264d887d2f8649da0b89ab2a285949a217f4ec): Version 1.1.10
+- [`1e80b3f`](https://github.com/pixlcore/xysat/commit/1e80b3fb3c27f14999e94811089f58e589767638): Dep: Bump pixl-server to v1.0.54 for logger race condition fix on Windows.
+- [`26304c5`](https://github.com/pixlcore/xysat/commit/26304c542df8493bf6fd08c23aa1cba91a335a38): Fix: Remove legacy undocumented secret key auth method.
+- [`5612c6b`](https://github.com/pixlcore/xysat/commit/5612c6b39dd9546c1f5765a4fe59f57b09f8f8bd): Fix: Use secure JSON parsing across the app.
+- [`806bd63`](https://github.com/pixlcore/xysat/commit/806bd63a6c367a9080a07fdf409a0815b044c5f6): Dep: Bump several pixlcore modules to latest, for secure JSON parsing.
+- [`252aa22`](https://github.com/pixlcore/xysat/commit/252aa22ac78cf61a7c890879acb09344eec025db): Meta: Change release script to preflight check latest Node.js version.
+
+## Version v1.1.9
+
+> November 4, 2026
+
+- [`966258e`](https://github.com/pixlcore/xysat/commit/966258ee839e615c220b68b7fb885da71bba0459): Version 1.1.9
+- [`63b71de`](https://github.com/pixlcore/xysat/commit/63b71de2f2f9a0bd7c9a3ad63ed68ad9bafe9351): Meta: Bump bundled Node.js to v24.22.2 for latest fixes.
+- [`197a266`](https://github.com/pixlcore/xysat/commit/197a2666dcce1c7c8a805f39076a1734be54c93d): Dep: Bump systeminformation to v5.3.19 for latest fixes.
+- [`2f2cb18`](https://github.com/pixlcore/xysat/commit/2f2cb187cc64306b4b5695e3370899b5a6b20f6e): Meta: Add flag to force fresh pull of base docker image on GH actions build.
+
+## Version v1.1.8
+
+> October 29, 2026
+
+- [`9b6bb5e`](https://github.com/pixlcore/xysat/commit/9b6bb5e17a12f16baab6a058931b56e1a7ee5e2a): Dep: Bump systeminformation to v5.33.18 for latest fixes.
+- [`f954e40`](https://github.com/pixlcore/xysat/commit/f954e4008ed60ad35bcef77795bd9dd4b481fdba): Version 1.1.8
+- [`0a3d7b1`](https://github.com/pixlcore/xysat/commit/0a3d7b154a5cbc43a51bac2804167bb3900d00d2): Dep: Bump pixl-tools to v2.0.6 to remove vulnerable picomatch dependency.
+
+## Version v1.1.7
+
+> October 19, 2026
+
+- [`c9b1960`](https://github.com/pixlcore/xysat/commit/c9b19600968a4c54759007358bc40393f7589595): Version 1.1.7
+- [`7442db1`](https://github.com/pixlcore/xysat/commit/7442db14044a49e7636a2ab2d1de48b51c5d1900): Feature: Terminal: Improve shell detection and startup error reporting.
+- [`4e3ba92`](https://github.com/pixlcore/xysat/commit/4e3ba9204305fa048f45b9ea04243adff31c66ea): Dep: Bump systeminformation to v5.33.16 for latest bug fixes.
+
+## Version v1.1.6
+
+> October 13, 2026
+
+- [`95e4a7c`](https://github.com/pixlcore/xysat/commit/95e4a7c54f15cfcb820cfc48829ac818bc4e38bf): Version 1.1.6
+- [`402f3e5`](https://github.com/pixlcore/xysat/commit/402f3e574481a9fde53476e0bcb0fb1a3bab7239): Bug Fix: HTTP Plugin is not redacting some secrets from diagnostic output.  Fixes pixlcore/xyops#472.
+
+## Version v1.1.5
+
+> October 11, 2026
+
+- [`9770b41`](https://github.com/pixlcore/xysat/commit/9770b41f57d8fe775fd480c71973672d885265ef): Version 1.1.5
+- [`02ef38d`](https://github.com/pixlcore/xysat/commit/02ef38d3ec1cb9b8970edbf04accf8d552d04cf7): Bug Fix: Disable total ENV soft limit.
+- [`a71c866`](https://github.com/pixlcore/xysat/commit/a71c866336dcadc704755ba6245c3b64b8f0f665): Feature: Add support for new "job_data_env" config param, to disable all job data ENV keys.
+- [`3d643fa`](https://github.com/pixlcore/xysat/commit/3d643faefbbd7f1924a65097b2b188fcc3d12186): Bug Fix: Increase maximum STDIN size from 1MB to 32MB.
+
+## Version v1.1.4
+
+> October 10, 2026
+
+- [`d7f0cba`](https://github.com/pixlcore/xysat/commit/d7f0cba9b2205438f948f72f69807e07c0f4f922): Version 1.1.4
+- [`6c06878`](https://github.com/pixlcore/xysat/commit/6c068781b6dc87369004d505fa5da8fc08073a20): Feature: Limit job environment size before spawning child processes
+- [`38d9533`](https://github.com/pixlcore/xysat/commit/38d9533decb2b601d536c67c2e75af21e55b18de): Feature: Improve logging around upgrade requests with jobs still active.
+
+## Version v1.1.3
+
+> October 7, 2026
+
+- [`f1f0d88`](https://github.com/pixlcore/xysat/commit/f1f0d88ff1770e4b56624cd7dd86ad7d46379a6b): Version 1.1.3
+- [`3b81fd1`](https://github.com/pixlcore/xysat/commit/3b81fd19e76835f02effe7b1779ed4e0e1ff15e2): Dep: Bump shell-quote to v1.12.0 for vuln fix.
+- [`c6d5a5e`](https://github.com/pixlcore/xysat/commit/c6d5a5ef122ad0b1fe8b2a0e54bdefdd88919fda): Bug Fix: Prevent crash if "ps" command returns fewer than the expected number of rows.  Fixes pixlcore/xyops#463
+- [`e6fcb01`](https://github.com/pixlcore/xysat/commit/e6fcb01ac8898d971805ea2209030e6e528bbf29): Meta: Cleanup Dockerfile, reduce layers and optimize for size.
+
+## Version v1.1.2
+
+> October 2, 2026
+
+- [`86ef1f6`](https://github.com/pixlcore/xysat/commit/86ef1f699185bdd95296283c06b0ea82caddc5b9): Version 1.1.2
+- [`19935d6`](https://github.com/pixlcore/xysat/commit/19935d6fc8eab202ea451b0fec6b4ec16dc8aea1): Dep: Bump systeminformation to v5.33.15 for latest fixes
+- [`ba2f434`](https://github.com/pixlcore/xysat/commit/ba2f43496305c309f7ecd0ceaf381d4aebfe0783): Feature: Log xySat version into job metadata when launching a job.
+- [`60c4dfc`](https://github.com/pixlcore/xysat/commit/60c4dfc58dcd168b1b5b9ceb5b6e2270d4175bc2): Dep: Override "basic-ftp" (sub-sub-sub-sub-dep of pixl-request) to v6.2.1 for vuln fix, that isn't fixed in any of the parents.
+
+## Version v1.1.1
+
+> September 30, 2026
+
+- [`0d58d1d`](https://github.com/pixlcore/xysat/commit/0d58d1dd2699a30e9c238bf2db3a284e3ff1864e): Version 1.1.1
+- [`390a5fd`](https://github.com/pixlcore/xysat/commit/390a5fd43954cf94cba744eac5a287abee8abab2): Feature: Add job metadata row showing the exact plugin command that is spawned (includes sudo wrapper if enabled).
+- [`068385c`](https://github.com/pixlcore/xysat/commit/068385cc1f29eb03fbb5dbd3c3c88cd1f04df501): Feature: Support plugin.sudo to wrap child spawn in sudo, to preserve user's supplemental groups.  Ref: pixlcore/xyops#460
+- [`4b67f27`](https://github.com/pixlcore/xysat/commit/4b67f27eb3180274c3be43bc540ceb55cf08e6fa): Dep: Bump pixl-boot to v2.0.6 for new "darwin_interactive" flag.
+- [`2df699e`](https://github.com/pixlcore/xysat/commit/2df699e3c57565e27e08010743c77765cd1c41ce): Bug Fix: Set new "darwin_interactive" flag to prevent throttling on reboot.
+- [`d19f8a3`](https://github.com/pixlcore/xysat/commit/d19f8a33050df18e1a214e1a2420b1f69d9cfb0a): Bug Fix: Do not advertise terminal feature if zigPty failed to load.
+
+## Version v1.1.0
+
+> September 23, 2026
+
+- [`c59f139`](https://github.com/pixlcore/xysat/commit/c59f13937e0a7f2f99e3287dcbe6e8c8f642f22a): Version 1.1.0
+- [`8852812`](https://github.com/pixlcore/xysat/commit/8852812ce0cd1839cf1a7dbbcfde5640dd0b81fc): Feature: Terminals: Improve open/close handling, comm, logging, and cleanup of stale refs.
+- [`aaa252b`](https://github.com/pixlcore/xysat/commit/aaa252baaa21c0d533ac8df4dc805454834ff7b5): Docker: Ensure bundled node.js binary runs after self-upgrade.
+- [`2910a52`](https://github.com/pixlcore/xysat/commit/2910a527ee19d6c4ed2b42b23e8b25108eba0656): Feature: Backend for new admin terminal system, for interactive shells in the UI
+- [`844d62e`](https://github.com/pixlcore/xysat/commit/844d62ef8380408cad11aa4623cf633e5391ef11): Bug Fix: Shell Plugin: Strip ANSI color codes from error output.
+- [`75d5a9a`](https://github.com/pixlcore/xysat/commit/75d5a9a257ebbfb843d5f0bf337a7fc67a31a22d): Meta: Docker Bulld: Use github.repository variable instead of github.repository_owner
+- [`68532e7`](https://github.com/pixlcore/xysat/commit/68532e7a2e1bb222854d6592ecb876d3714129e5): Dep: Bump systeminformation to v5.33.13 for latest fixes.
+- [`6b1a67d`](https://github.com/pixlcore/xysat/commit/6b1a67daad8de46d21b06f7e81e44b42fe3b25fb): Dep: Remove unused node-pty and ssh2 modules, add new zigpty module.
+- [`8f6da73`](https://github.com/pixlcore/xysat/commit/8f6da73df239f3581ca1526bd3baf6ffb2d9c713): Meta: Bump Node.js to v24 in packaged distribution.
+- [`ffc5179`](https://github.com/pixlcore/xysat/commit/ffc51791b29e3a673ca210bdfc01aac4818a1af0): Meta: Upgrade GitHub Actions components to latest versions.
+- [`b0cda70`](https://github.com/pixlcore/xysat/commit/b0cda70d07e7a8de5eb9ecd3c4e72b95580037e2): Docker: Bump Node.js to v24
+- [`efb7287`](https://github.com/pixlcore/xysat/commit/efb7287f6ee672f9db6f36d379dd92442c7a360c): Bug Fix: Disallow multiple parallel upgrades from happening at once.
+- [`2788387`](https://github.com/pixlcore/xysat/commit/27883871b2d83e831b32bb6cd8b25f8297fdc1d2): Feature: Replace systeminformation's networkInterfaces call with in-house version for Linux (50X faster).  Fixes #15
+- [`43b0a8a`](https://github.com/pixlcore/xysat/commit/43b0a8ac1dc8c44335ef02757cf587550d111504): Feature: Cache network interface list to avoid expensive systeminformation call every minute.  Ref #15.
+- [`e54cde5`](https://github.com/pixlcore/xysat/commit/e54cde5ac42449d4216ae2dc94511f920f07f435): Bug Fix: Windows on EU locales such as Swedish require YYYY/MM/DD date format for background task scheduling.  Fixes pixlcore/xyops#453.
+
 ## Version v1.0.47
 
 > September 15, 2026

@@ -8,6 +8,13 @@ const Path = require('path');
 const fs = require('fs');
 const cp = require('child_process');
 const os = require('os');
+
+// Older conductor upgrade scripts leave stale nested copies of pixl-tools behind.
+// These packages use the top-level copy, so remove leftovers before loading them.
+for (const name of ['pixl-config', 'pixl-server', 'pixl-cli', 'pixl-request', 'pixl-logger', '@pixlcore/xyops-sdk']) {
+	fs.rmSync( Path.join(__dirname, 'node_modules', name, 'node_modules', 'pixl-tools'), { recursive: true, force: true } );
+}
+
 const PixlServer = require("pixl-server");
 const pkg = require('./package.json');
 const self_bin = Path.resolve(process.argv[0]) + ' ' + Path.resolve(process.argv[1]);
@@ -217,7 +224,8 @@ var boot_opts = {
 	linux_type: "forking",
 	linux_after: "network.target",
 	linux_wanted_by: "multi-user.target",
-	darwin_type: "agent"
+	darwin_type: "agent",
+	darwin_interactive: true
 };
 
 if (args.install || (args.other && (args.other[0] == 'install'))) {
@@ -306,7 +314,7 @@ else {
 	delete args.other;
 	
 	if (Tools.numKeys(args) && !args.debug && !args.echo) {
-		var temp_config = Tools.mergeHashes( JSON.parse( fs.readFileSync( config_file, 'utf8' ) ), args );
+		var temp_config = Tools.mergeHashes( Tools.sjson.parse( fs.readFileSync( config_file, 'utf8' ) ), args );
 		Tools.writeFileAtomicSync( config_file, JSON.stringify(temp_config, null, "\t") + "\n", { mode: 0o600, flush: true } );
 	}
 	
@@ -326,16 +334,7 @@ else {
 		// server startup complete
 		process.title = "xyOps Satellite";
 		
-		if (server.config.get('auth_token')) {
-			server.logDebug(3, "Authentication method: auth_token");
-		}
-		else if (server.config.get('secret_key')) {
-			server.logDebug(3, "Authentication method: secret_key");
-		}
-		else {
-			server.logDebug(1, "ERROR: Both auth_token and secret_key are missing from config. Shutting down.");
-			server.shutdown();
-		}
+		server.logDebug(3, "Authentication method: auth_token");
 	} );
 	
 	// process.once('SIGINT', function() {
